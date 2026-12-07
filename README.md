@@ -1,0 +1,1 @@
+# MediMind_AI_Major_Project
